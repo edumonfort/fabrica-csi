@@ -8,16 +8,55 @@
     />
     <meta name="theme-color" content="#101216" />
     <link rel="icon" href="data:," />
+    <link rel="preload" as="image" href="./assets/loading-bg.webp" />
+    <style>body{margin:0;background:#141820;color:#f3f5f8;font-family:system-ui,-apple-system,sans-serif;overflow:hidden}.loading-screen{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden;background:#141820}.loading-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(12px) brightness(.6);transform:scale(1.08)}</style>
     <title>Fábrica CSI: Turno Cero</title>
-    <script type="module" crossorigin src="./assets/index-CO_uEi9T.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-CYiFjMn6.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DSlqJDk8.css">
+    <script type="module" crossorigin src="./assets/index-Bi8TBuXM.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-BXZxcwdM.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-FU43nrDc.css">
   </head>
   <body>
     <div id="app">
       <canvas id="game-canvas"></canvas>
       <div class="bodycam-vignette" aria-hidden="true"></div>
       <div id="ui-root"></div>
+      <div id="loading-screen" class="loading-screen" data-testid="loading-screen">
+        <img class="loading-bg" src="./assets/loading-bg.webp" alt="" aria-hidden="true" />
+        <div class="loading-vignette" aria-hidden="true"></div>
+        <div class="loading-card modal-box" data-testid="modal-portada">
+          <div class="modal-kicker"><span class="rec-dot"></span> BODYCAM DE INSPECCIÓN INDUSTRIAL</div>
+          <h1 class="modal-title">Fábrica CSI: Turno Cero</h1>
+          <p class="modal-lead">
+            <strong>El orden y limpieza no es estética: es cultura preventiva.</strong><br />
+            Recorre los dos sectores de la nave al atardecer, diagnostica los 5 focos de riesgo de cada zona,
+            aplica medidas sencillas y prioriza el <strong>★ Hallazgo Estrella</strong>.
+          </p>
+          <div class="controls-grid">
+            <div class="controls-item">
+              <strong>Móvil / Táctil</strong>
+              Joystick izq. para caminar · Arrastra dcha. para mirar · Toca un foco para inspeccionar
+            </div>
+            <div class="controls-item">
+              <strong>Escritorio</strong>
+              WASD / Flechas · Arrastra ratón para mirar · Clic o tecla E para inspeccionar
+            </div>
+          </div>
+          <div class="loading-progress-wrap" data-testid="loading-progress">
+            <div class="loading-progress-meta">
+              <span id="loading-status">Cargando nave industrial…</span>
+              <span id="loading-pct" class="loading-pct">0%</span>
+            </div>
+            <div class="loading-bar-track">
+              <div id="loading-bar-fill" class="loading-bar-fill" style="width: 4%"></div>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button id="btn-start-turno" class="primary-btn" data-testid="btn-start" disabled>
+              Cargando… 0%
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   </body>
 </html>
