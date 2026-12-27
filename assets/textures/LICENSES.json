@@ -1,0 +1,83 @@
+{
+  "concrete_floor": {
+    "polyhaven_id": "concrete_floor_worn_001",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "concrete_floor_diff.jpg",
+      "nor": "concrete_floor_nor.jpg",
+      "rough": "concrete_floor_rough.jpg"
+    }
+  },
+  "concrete_wall": {
+    "polyhaven_id": "concrete_wall_008",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "concrete_wall_diff.jpg",
+      "nor": "concrete_wall_nor.jpg",
+      "rough": "concrete_wall_rough.jpg"
+    }
+  },
+  "wood_planks": {
+    "polyhaven_id": "brown_planks_05",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "wood_planks_diff.jpg",
+      "nor": "wood_planks_nor.jpg",
+      "rough": "wood_planks_rough.jpg"
+    }
+  },
+  "metal_plate": {
+    "polyhaven_id": "metal_plate_02",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "metal_plate_diff.jpg",
+      "nor": "metal_plate_nor.jpg",
+      "rough": "metal_plate_rough.jpg"
+    }
+  },
+  "rusty_metal": {
+    "polyhaven_id": "rusty_metal_04",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "rusty_metal_diff.jpg",
+      "nor": "rusty_metal_nor.jpg",
+      "rough": "rusty_metal_rough.jpg"
+    }
+  },
+  "blue_metal": {
+    "polyhaven_id": "blue_metal_plate",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "blue_metal_diff.jpg",
+      "nor": "blue_metal_nor.jpg",
+      "rough": "blue_metal_rough.jpg"
+    }
+  },
+  "shutter": {
+    "polyhaven_id": "painted_metal_shutter",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "shutter_diff.jpg",
+      "nor": "shutter_nor.jpg",
+      "rough": "shutter_rough.jpg"
+    }
+  },
+  "corrugated": {
+    "polyhaven_id": "corrugated_iron_02",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "corrugated_diff.jpg",
+      "nor": "corrugated_nor.jpg",
+      "rough": "corrugated_rough.jpg"
+    }
+  },
+  "burlap": {
+    "polyhaven_id": "hessian_230",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "maps": {
+      "diff": "burlap_diff.jpg",
+      "nor": "burlap_nor.jpg",
+      "rough": "burlap_rough.jpg"
+    }
+  }
+}
